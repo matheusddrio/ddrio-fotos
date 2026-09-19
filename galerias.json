@@ -568,7 +568,7 @@
   "Familia_Crianca": {
    "titulo": "Familia com Crianca",
    "proposito": "Peca para familia com crianca",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "homologada_por": "Matheus (fundador) — 19/09/2026",
    "fotos": [
     {
      "id": "DDRIO-HERO-00033",
@@ -674,9 +674,9 @@
      "marca_terceiro": "insumo servido a bordo, incidental — liberado pelo CCE-2026-003 v1.2 §4-ter(b). A Iris NÃO nomeia a marca em texto (13.10)."
     }
    ],
-   "liberada_para_agente": false,
+   "liberada_para_agente": true,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "HOMOLOGADA E LIBERADA pelo fundador em 19/09/2026",
    "usar_frase_como_legenda": false
   },
   "Hospitalidade": {
@@ -1599,22 +1599,9 @@
   },
   "Servico_de_Bordo": {
    "titulo": "Servico de Bordo",
-   "proposito": "Provar bar, gastronomia e bebidas a bordo",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "proposito": "Prova do serviço de bordo. Lista ECUMÊNICA: só entra ativo cuja vocação principal é o próprio serviço — espumante, frutas, petiscos, brinde. Foto de casal, de grupo ou de despedida que apenas COMUNICA serviço de bordo não entra, porque a Iris pega qualquer uma da lista e ela tem que servir para qualquer persona. Curadoria do fundador em 19/09/2026.",
+   "homologada_por": "Matheus (fundador) — depuração de 19/09/2026 (9 ativos retirados por vocação divergente)",
    "fotos": [
-    {
-     "id": "DDRIO-HERO-00010",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00010.jpg",
-     "nome": "Beijo do casal com Pão de Açúcar",
-     "valor": "A",
-     "mostra": [
-      "casal",
-      "por-do-sol",
-      "vela"
-     ],
-     "frase": "o Rio, as flores e voces dois",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
     {
      "id": "DDRIO-HERO-00014",
      "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00014.jpg",
@@ -1643,93 +1630,6 @@
      "frase_origem": "catalogo (promessa_visual)"
     },
     {
-     "id": "DDRIO-HERO-00121",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00121.jpg",
-     "nome": "Casal brindando na proa com o Pão de Açúcar ao fundo",
-     "valor": "A",
-     "mostra": [
-      "casal",
-      "celebracao",
-      "por-do-sol",
-      "servico-de-bordo"
-     ],
-     "frase": "o brinde depois do sim",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00122",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00122.jpg",
-     "nome": "Casal em gesto de afeto com o Cristo Redentor ao fundo",
-     "valor": "A",
-     "mostra": [
-      "casal",
-      "vela"
-     ],
-     "frase": "o Cristo de testemunha",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00130",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00130.jpg",
-     "nome": "Troca de alianças entre dois homens a bordo, com o Pão de Açúcar",
-     "valor": "A",
-     "mostra": [
-      "casal",
-      "celebracao"
-     ],
-     "frase": "a alianca entrando no dedo, com o Rio atras",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00021",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00021.jpg",
-     "nome": "Grupo posando com drinques na proa da lancha",
-     "valor": "A",
-     "mostra": [
-      "celebracao",
-      "grupo"
-     ],
-     "frase": "cabe o grupo inteiro, com espaco de sobra",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00025",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00025.jpg",
-     "nome": "Despedida de solteira brindando com Pão de Açúcar",
-     "valor": "A",
-     "mostra": [
-      "celebracao",
-      "grupo",
-      "servico-de-bordo"
-     ],
-     "frase": "dezoito amigas na mesma proa",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00136",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00136.jpg",
-     "nome": "Encontro de gerações: duas mulheres rindo a bordo",
-     "valor": "A",
-     "mostra": [
-      "grupo",
-      "vela"
-     ],
-     "frase": "idade nenhuma atrapalha o passeio",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00137",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00137.jpg",
-     "nome": "Amigas rindo com taças personalizadas em despedida de solteira",
-     "valor": "A",
-     "mostra": [
-      "grupo",
-      "servico-de-bordo"
-     ],
-     "frase": "cada taca com um nome",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
      "id": "DDRIO-HERO-00143",
      "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00143.jpg",
      "nome": "Grupo brindando com o MAC de Niterói ao fundo",
@@ -1741,18 +1641,6 @@
       "servico-de-bordo"
      ],
      "frase": "a manha tambem e hora de brindar",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00144",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00144.jpg",
-     "nome": "Casal na proa com decoração romântica a bordo",
-     "valor": "A",
-     "mostra": [
-      "casal",
-      "vela"
-     ],
-     "frase": "o barco decorado so para voces",
      "frase_origem": "catalogo (promessa_visual)"
     },
     {
@@ -1798,7 +1686,7 @@
    ],
    "liberada_para_agente": false,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "DEPURADA pelo fundador em 19/09/2026 — aguarda liberação",
    "usar_frase_como_legenda": false
   },
   "Open_Sunset_Panorama": {
@@ -2280,6 +2168,7 @@
   "nota_foco": "O campo 'mostra' diz o que a foto PROVA. A Iris pode pedir um foco; o codigo filtra dentro da galeria ja liberada. A curadoria continua sendo humana.",
   "decisao_marca_dagua": "Decisao do fundador em 28/08/2026: marca d'agua ANTIGA DA PROPRIA DDRio nao desqualifica ativo para uso comercial. Nao alcanca assinatura de terceiro nem marca de terceiro, que seguem bloqueadas. Ver CCE-2026-003 §4.",
   "correcao_28_08": "Frase do foco 'vela' corrigida: a anterior dizia 'nao e passeio de motor', promessa que a operacao nao controla (o veleiro usa motor na marina e sem vento). Achado do fundador.",
-  "nota_assinatura_terceiro": "DDRIO-HERO-00147 tem assinatura de fotógrafa legível. O fundador autorizou o uso, mas o CCE-2026-003 §4 bloqueia assinatura de terceiro e essa cláusula não foi emendada. A foto está no repositório e no site, e fora de galeria liberada, até decisão específica do fundador sobre a cláusula."
+  "nota_assinatura_terceiro": "DDRIO-HERO-00147 tem assinatura de fotógrafa legível. O fundador autorizou o uso, mas o CCE-2026-003 §4 bloqueia assinatura de terceiro e essa cláusula não foi emendada. A foto está no repositório e no site, e fora de galeria liberada, até decisão específica do fundador sobre a cláusula.",
+  "regra_lista_ecumenica": "Princípio do fundador, 19/09/2026: uma galeria temática é ECUMÊNICA — a Iris pega qualquer foto dela e a foto tem que servir. Portanto só entra ativo cuja VOCAÇÃO PRINCIPAL é o tema da galeria. Ativo de outra vocação que apenas comunica o tema fica fora, mesmo sendo boa foto."
  }
 }
