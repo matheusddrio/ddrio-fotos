@@ -1,10 +1,10 @@
 {
  "manifesto": "DDRio - Patrimonio Visual para WhatsApp (derivadas .w1)",
- "gerado_em": "2026-08-28",
+ "gerado_em": "2026-09-19",
  "base_url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/",
  "derivada": "1280px lado maior, JPEG q82, progressivo, metadados EXIF removidos",
- "criterio": "apenas ativos com apto_publicacao_externa = true; VIEW_Uso_Interno excluida integralmente",
- "fonte": "catalogo_mestre_hero.json v1.11 + Views homologadas por Matheus em 19/08/2026",
+ "criterio": "apenas ativos com apto_publicacao_externa = true; VIEW_Uso_Interno excluída integralmente; marca de terceiro conforme CCE-2026-003 v1.2 §4-ter (natureza da marca)",
+ "fonte": "catalogo_mestre_hero.json v1.15 + Views homologadas em 19/08/2026 + leitura comercial Z2 v0.3 (19/09/2026)",
  "galerias": {
   "Casal_Homoafetivo": {
    "titulo": "Casal Homoafetivo",
@@ -48,6 +48,24 @@
      ],
      "frase": "um fim de tarde a dois",
      "frase_origem": "catalogo (promessa_visual)"
+    },
+    {
+     "id": "DDRIO-HERO-00148",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00148.jpg",
+     "nome": "Pedido de casamento entre dois homens na proa",
+     "valor": "A",
+     "foco_principal": "celebracao",
+     "mostra": [
+      "casal",
+      "celebracao"
+     ],
+     "frase": "O pedido é igual para todo mundo — e acontece a bordo.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A9"
+     ],
+     "marca_dagua_antiga": true
     }
    ],
    "liberada_para_agente": false,
@@ -587,6 +605,73 @@
      ],
      "frase": "as criancas se divertem a bordo",
      "frase_origem": "catalogo (promessa_visual)"
+    },
+    {
+     "id": "DDRIO-HERO-00149",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00149.jpg",
+     "nome": "Família com duas crianças e o MAC de Niterói",
+     "valor": "A",
+     "foco_principal": "familia",
+     "mostra": [
+      "crianca",
+      "familia",
+      "niteroi"
+     ],
+     "frase": "A família inteira junta, com o MAC de Niterói atrás.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00031",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00031.jpg",
+     "nome": "Mulher e criança em veleiro ao entardecer",
+     "valor": "S",
+     "foco_principal": "crianca",
+     "mostra": [
+      "crianca",
+      "familia",
+      "paisagem",
+      "por-do-sol"
+     ],
+     "frase": "Criança a bordo é tranquilo aqui — e o Pão de Açúcar assina o fundo.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00103",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00103.jpg",
+     "nome": "Grupo relaxando com cerveja a bordo do veleiro",
+     "valor": "B",
+     "foco_principal": "vela",
+     "mostra": [
+      "familia",
+      "grupo",
+      "servico-de-bordo",
+      "vela"
+     ],
+     "frase": "Vela aberta e cheia, o grupo inteiro a bordo. A gente veleja de verdade.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A0"
+     ],
+     "marca_dagua_antiga": true,
+     "marca_terceiro": "insumo servido a bordo, incidental — liberado pelo CCE-2026-003 v1.2 §4-ter(b). A Iris NÃO nomeia a marca em texto (13.10)."
     }
    ],
    "liberada_para_agente": false,
@@ -1302,6 +1387,28 @@
      ],
      "frase": "ha cabine para descansar",
      "frase_origem": "catalogo (promessa_visual)"
+    },
+    {
+     "id": "DDRIO-HERO-00147",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00147.jpg",
+     "nome": "Cisnes de toalha na proa antes do embarque",
+     "valor": "A",
+     "foco_principal": "embarque",
+     "mostra": [
+      "casal",
+      "embarcacao",
+      "embarque",
+      "servico-de-bordo"
+     ],
+     "frase": "O casal de cisnes de toalha já espera vocês na proa.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A0",
+      "A3",
+      "A4",
+      "A9"
+     ],
+     "assinatura_terceiro": "assinatura Luciana Nogueira legivel no canto inferior direito"
     }
    ],
    "liberada_para_agente": false,
@@ -1464,6 +1571,25 @@
      ],
      "frase": "o barco decorado so para voces",
      "frase_origem": "catalogo (promessa_visual)"
+    },
+    {
+     "id": "DDRIO-HERO-00146",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00146.jpg",
+     "nome": "Mãos com as alianças e o Pão de Açúcar ao fundo",
+     "valor": "S",
+     "foco_principal": "celebracao",
+     "mostra": [
+      "casal",
+      "celebracao",
+      "paisagem"
+     ],
+     "frase": "As duas mãos com as alianças, e o Pão de Açúcar de testemunha.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A9"
+     ],
+     "marca_dagua_antiga": true
     }
    ],
    "liberada_para_agente": false,
@@ -1628,6 +1754,46 @@
      ],
      "frase": "o barco decorado so para voces",
      "frase_origem": "catalogo (promessa_visual)"
+    },
+    {
+     "id": "DDRIO-HERO-00030",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00030.jpg",
+     "nome": "Espumante no gelo com petiscos a bordo",
+     "valor": "A",
+     "foco_principal": "servico-de-bordo",
+     "mostra": [
+      "celebracao",
+      "servico-de-bordo"
+     ],
+     "frase": "O espumante vem no balde de gelo, com pétalas de rosa. A gente cuida do detalhe.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A8"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00062",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00062.jpg",
+     "nome": "Taças de espumante e buquê de rosas a bordo",
+     "valor": "A",
+     "foco_principal": "celebracao",
+     "mostra": [
+      "casal",
+      "celebracao",
+      "servico-de-bordo"
+     ],
+     "frase": "As taças lado a lado e o buquê ao fundo: a moldura do pedido já está pronta.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A9"
+     ]
     }
    ],
    "liberada_para_agente": false,
@@ -1892,12 +2058,209 @@
     }
    ],
    "usar_frase_como_legenda": true
+  },
+  "Selecao_do_Fundador": {
+   "titulo": "Seleção do Fundador — setembro/2026",
+   "proposito": "Ativos lidos e liberados um a um pelo fundador na rodada Z2 v0.3 (19/09/2026), com autorização expressa de uso pela Iris e pelo site. Cobre pedido de casamento, família com criança, embarque, serviço de bordo e a prova de velejar para grupo. A Iris escolhe pelo campo 'foco_principal'.",
+   "homologada_por": "Matheus (fundador) — autorização expressa de 19/09/2026, registrada na Z2 v0.3",
+   "versao": "1.0",
+   "liberada_para_agente": true,
+   "estado_curadoria": "CURADA E LIBERADA pelo fundador em 19/09/2026",
+   "legenda": "DDRio · Baía de Guanabara, Rio de Janeiro ⛵️",
+   "fotos": [
+    {
+     "id": "DDRIO-HERO-00029",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00029.jpg",
+     "nome": "Veleiro atracado na marina ao pôr do sol",
+     "valor": "A",
+     "foco_principal": "embarque",
+     "mostra": [
+      "embarcacao",
+      "embarque",
+      "por-do-sol"
+     ],
+     "frase": "É esse o barco e é esse o píer — Marina da Glória, no fim da tarde.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A0",
+      "A1",
+      "A3",
+      "A2",
+      "A4",
+      "A8",
+      "A9"
+     ]
+    },
+    {
+     "id": "DDRIO-HERO-00030",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00030.jpg",
+     "nome": "Espumante no gelo com petiscos a bordo",
+     "valor": "A",
+     "foco_principal": "servico-de-bordo",
+     "mostra": [
+      "celebracao",
+      "servico-de-bordo"
+     ],
+     "frase": "O espumante vem no balde de gelo, com pétalas de rosa. A gente cuida do detalhe.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A8"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00031",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00031.jpg",
+     "nome": "Mulher e criança em veleiro ao entardecer",
+     "valor": "S",
+     "foco_principal": "crianca",
+     "mostra": [
+      "crianca",
+      "familia",
+      "paisagem",
+      "por-do-sol"
+     ],
+     "frase": "Criança a bordo é tranquilo aqui — e o Pão de Açúcar assina o fundo.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00062",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00062.jpg",
+     "nome": "Taças de espumante e buquê de rosas a bordo",
+     "valor": "A",
+     "foco_principal": "celebracao",
+     "mostra": [
+      "casal",
+      "celebracao",
+      "servico-de-bordo"
+     ],
+     "frase": "As taças lado a lado e o buquê ao fundo: a moldura do pedido já está pronta.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A9"
+     ]
+    },
+    {
+     "id": "DDRIO-HERO-00103",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00103.jpg",
+     "nome": "Grupo relaxando com cerveja a bordo do veleiro",
+     "valor": "B",
+     "foco_principal": "vela",
+     "mostra": [
+      "familia",
+      "grupo",
+      "servico-de-bordo",
+      "vela"
+     ],
+     "frase": "Vela aberta e cheia, o grupo inteiro a bordo. A gente veleja de verdade.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A0"
+     ],
+     "marca_dagua_antiga": true,
+     "marca_terceiro": "insumo servido a bordo, incidental — liberado pelo CCE-2026-003 v1.2 §4-ter(b). A Iris NÃO nomeia a marca em texto (13.10)."
+    },
+    {
+     "id": "DDRIO-HERO-00122",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00122.jpg",
+     "nome": "Casal em gesto de afeto com o Cristo Redentor ao fundo",
+     "valor": "A",
+     "foco_principal": "casal",
+     "mostra": [
+      "casal",
+      "celebracao",
+      "paisagem"
+     ],
+     "frase": "O mesmo casal, agora com o Cristo Redentor atrás e o mar brilhando ao fundo.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A1",
+      "A9"
+     ]
+    },
+    {
+     "id": "DDRIO-HERO-00146",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00146.jpg",
+     "nome": "Mãos com as alianças e o Pão de Açúcar ao fundo",
+     "valor": "S",
+     "foco_principal": "celebracao",
+     "mostra": [
+      "casal",
+      "celebracao",
+      "paisagem"
+     ],
+     "frase": "As duas mãos com as alianças, e o Pão de Açúcar de testemunha.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A9"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00148",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00148.jpg",
+     "nome": "Pedido de casamento entre dois homens na proa",
+     "valor": "A",
+     "foco_principal": "celebracao",
+     "mostra": [
+      "casal",
+      "celebracao"
+     ],
+     "frase": "O pedido é igual para todo mundo — e acontece a bordo.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A3",
+      "A9"
+     ],
+     "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00149",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00149.jpg",
+     "nome": "Família com duas crianças e o MAC de Niterói",
+     "valor": "A",
+     "foco_principal": "familia",
+     "mostra": [
+      "crianca",
+      "familia",
+      "niteroi"
+     ],
+     "frase": "A família inteira junta, com o MAC de Niterói atrás.",
+     "frase_origem": "derivada da leitura comercial do fundador (Z2 v0.3) — redação do agente, aberta a correção",
+     "produtos": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+     ],
+     "marca_dagua_antiga": true
+    }
+   ]
   }
  },
  "controle": {
   "regra": "A Iris só pode enviar galeria com liberada_para_agente = true. As demais existem aqui para curadoria e NAO sao enviaveis.",
   "quem_libera": "Matheus (fundador), por curadoria homologada. Alterar este campo e ato de governanca, nao de manutencao.",
-  "atualizado_em": "2026-08-28",
+  "atualizado_em": "2026-09-19",
   "vocabulario_foco": [
    "embarque",
    "vela",
@@ -1916,6 +2279,7 @@
   ],
   "nota_foco": "O campo 'mostra' diz o que a foto PROVA. A Iris pode pedir um foco; o codigo filtra dentro da galeria ja liberada. A curadoria continua sendo humana.",
   "decisao_marca_dagua": "Decisao do fundador em 28/08/2026: marca d'agua ANTIGA DA PROPRIA DDRio nao desqualifica ativo para uso comercial. Nao alcanca assinatura de terceiro nem marca de terceiro, que seguem bloqueadas. Ver CCE-2026-003 §4.",
-  "correcao_28_08": "Frase do foco 'vela' corrigida: a anterior dizia 'nao e passeio de motor', promessa que a operacao nao controla (o veleiro usa motor na marina e sem vento). Achado do fundador."
+  "correcao_28_08": "Frase do foco 'vela' corrigida: a anterior dizia 'nao e passeio de motor', promessa que a operacao nao controla (o veleiro usa motor na marina e sem vento). Achado do fundador.",
+  "nota_assinatura_terceiro": "DDRIO-HERO-00147 tem assinatura de fotógrafa legível. O fundador autorizou o uso, mas o CCE-2026-003 §4 bloqueia assinatura de terceiro e essa cláusula não foi emendada. A foto está no repositório e no site, e fora de galeria liberada, até decisão específica do fundador sobre a cláusula."
  }
 }

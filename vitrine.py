@@ -9,7 +9,7 @@ for i in D["ativos"]:
     im.resize((round(w*s),round(h*s)),Image.LANCZOS).save(t,"JPEG",quality=72,optimize=True,progressive=True)
 
 gal=G["galerias"]
-ORDEM=["Open_Sunset_Panorama","Open_Sunset_Casal","Private_Sunset_Casal","Servico_de_Bordo","Morning",
+ORDEM=["Selecao_do_Fundador","Open_Sunset_Panorama","Open_Sunset_Casal","Private_Sunset_Casal","Servico_de_Bordo","Morning",
        "Embarcacoes","Familia_Crianca","Casal_Homoafetivo","Despedida_Veleiro","Despedida_Traineira",
        "Lancha_Perola","Hospitalidade","Operacional_Chegada","Institucional"]
 ordem=[g for g in ORDEM if g in gal]+[g for g in gal if g not in ORDEM]
@@ -80,9 +80,10 @@ footer{{padding:26px 22px 60px;color:#6f7c8a;font-size:12.5px;max-width:74ch}} f
 <p>{len(D["ativos"])} fotografias. A <b style="color:#c9a227">Open Sunset — Panorama</b> é uma proposta:
 um pico do passeio por foto, mais uma amostra de quem vai a bordo. As frases em destaque são rascunho —
 espaço reservado para as suas palavras. Clique numa imagem para ver o arquivo que a Iris envia.</p></header>
-<nav>{nav}</nav>
+<nav>{nav}<a href="sequencias/pedido-casamento-2022-03-12/index.html" style="border-color:#c9a227;color:#c9a227">Sequência · Pedido de casamento <b>9</b></a></nav>
 {"".join(secs)}
-<footer><p><b>Isto não é o acervo.</b> A fonte da verdade é o <code>catalogo_mestre_hero.json</code> na
+<footer><p><b>Peça narrativa.</b> A <a href="sequencias/pedido-casamento-2022-03-12/index.html" style="color:#c9a227">sequência do pedido de casamento</a> conta a experiência em nove quadros. Não é galeria da Iris.</p>
+<p><b>Isto não é o acervo.</b> A fonte da verdade é o <code>catalogo_mestre_hero.json</code> na
 Knowledge Base, sob <code>03.10-Z0</code> e <code>03.10-Z1</code>. Estas são derivadas técnicas —
 1280&nbsp;px, JPEG q82, EXIF removido — que não substituem o original.</p>
 <p>Só entram ativos com <code>apto_publicacao_externa = true</code>. A View <code>Uso_Interno</code> não está aqui.</p>

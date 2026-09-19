@@ -1,0 +1,116 @@
+{
+ "peca": "Sequência de storytelling — Pedido de casamento a bordo",
+ "data_do_passeio": "2022-03-12",
+ "embarcacao": "Chama",
+ "proposito": "Peça de marketing narrativa: a experiência do pedido de casamento contada em nove quadros, do desembarque ao brinde. Pedido expresso do fundador em 19/09/2026.",
+ "base_url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/sequencias/pedido-casamento-2022-03-12/",
+ "derivada": "máximo 1280 px no lado maior, JPEG q82, progressivo, EXIF removido. Originais só existem em versão web (1000x667) — SEM ampliação.",
+ "limite_tecnico": "Serve para GitHub, WhatsApp e web. NÃO serve para banner grande nem impressão.",
+ "liberada_para_agente": false,
+ "estado_curadoria": "PEÇA NARRATIVA — não é galeria da Iris. Uso em site e conteúdo, sob decisão humana.",
+ "pessoas_identificaveis": true,
+ "nota_consentimento": "Clientes identificáveis. Publicação a pedido expresso do fundador (19/09/2026). O consentimento de imagem desta sessão não está registrado no catálogo — decisão do fundador.",
+ "fonte": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama (155 arquivos)",
+ "localizacao": "por impressão digital perceptual (pHash/dHash), identidade confirmada — os nomes de arquivo citados pelo fundador não existem no Drive",
+ "quadros": [
+  {
+   "ordem": 1,
+   "arquivo": "fotos/seq-01.jpg",
+   "titulo": "A chegada",
+   "legenda": "O casal desembarca do avião com o buquê na mão. A história começa antes do barco.",
+   "resolucao_px": "1000x667",
+   "bytes": 106046,
+   "sha256": "be6e58258aa268390d054725e028398f98f5545c36728ae1f45d9640e920f441",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (151).jpg"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "fotos/seq-02.jpg",
+   "titulo": "O disfarce",
+   "legenda": "Ele pede para fotografar a florzinha. Ela ainda não sabe.",
+   "resolucao_px": "1000x667",
+   "bytes": 104627,
+   "sha256": "10f9b0a444df509c6eb8f480bc85c241441d12f852eebe4c6cf488cc0baefe29",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (142).jpg"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "fotos/seq-03.jpg",
+   "titulo": "A silhueta",
+   "legenda": "O sol caindo sobre a Baía de Guanabara, os dois recortados contra a luz.",
+   "resolucao_px": "1000x667",
+   "bytes": 119189,
+   "sha256": "d9d7e8aaade61e9fe7339384d614e4f81edb343a6e6f930bcb07fba0f97f9f17",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (140).jpg"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "fotos/seq-04.jpg",
+   "titulo": "A assinatura",
+   "legenda": "As duas mãos com as alianças e o Pão de Açúcar de testemunha.",
+   "resolucao_px": "1000x667",
+   "bytes": 58039,
+   "sha256": "f5e007601bdc2f753af67abcfdc29a5edaccf00d7bb1d8203c52f8aa00f6edc5",
+   "hero": "DDRIO-HERO-00146",
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (138).jpg"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "fotos/seq-05.jpg",
+   "titulo": "O riso",
+   "legenda": "Ela rindo, fotografada por ele, segundos depois do sim.",
+   "resolucao_px": "1000x667",
+   "bytes": 89158,
+   "sha256": "44b0c85fbba86a90bc6f09d7b3991728e10f2d1311a911a465c0819643876c49",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (125).jpg"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "fotos/seq-06.jpg",
+   "titulo": "As alianças",
+   "legenda": "Os punhos lado a lado, os anéis no lugar.",
+   "resolucao_px": "1000x667",
+   "bytes": 77756,
+   "sha256": "4a878cda7b4793117e60c468ea588e76ed46592c3105049be9642345e166653a",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (85).jpg"
+  },
+  {
+   "ordem": 7,
+   "arquivo": "fotos/seq-07.jpg",
+   "titulo": "O beijo, com o MAC",
+   "legenda": "Do outro lado da baía, o Museu de Arte Contemporânea fecha o quadro.",
+   "resolucao_px": "1000x667",
+   "bytes": 117397,
+   "sha256": "4e3e062d29212639829610308aca5506685208e16d9f06847839303e2ee75b55",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (81).jpg"
+  },
+  {
+   "ordem": 8,
+   "arquivo": "fotos/seq-08.jpg",
+   "titulo": "O beijo, com o Corcovado",
+   "legenda": "O mesmo beijo, outro cartão-postal. O Rio inteiro cabe num passeio.",
+   "resolucao_px": "1000x667",
+   "bytes": 110000,
+   "sha256": "23b4d45b85609fb55e8fc033cc75cedaf65b0112c8a9d6236fa82d23c30aff80",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (39).jpg"
+  },
+  {
+   "ordem": 9,
+   "arquivo": "fotos/seq-09.jpg",
+   "titulo": "O brinde",
+   "legenda": "Alianças e espumante: o serviço de bordo entra no fim da história.",
+   "resolucao_px": "667x1000",
+   "bytes": 141785,
+   "sha256": "92181d707176b0ca67ba7e5cb402140179154a30324666a76b43637aa1f61246",
+   "hero": null,
+   "origem_drive": "PC - 2022/PC-22-03-12-1500 - Pedido - Rodrigo Cordela - Domingues - Chama/1 (36).jpg"
+  }
+ ]
+}
