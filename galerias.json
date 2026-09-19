@@ -4,12 +4,12 @@
  "base_url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/",
  "derivada": "1280px lado maior, JPEG q82, progressivo, metadados EXIF removidos",
  "criterio": "apenas ativos com apto_publicacao_externa = true; VIEW_Uso_Interno excluída integralmente; marca de terceiro conforme CCE-2026-003 v1.2 §4-ter (natureza da marca)",
- "fonte": "catalogo_mestre_hero.json v1.15 + Views homologadas em 19/08/2026 + leitura comercial Z2 v0.3 (19/09/2026)",
+ "fonte": "catalogo_mestre_hero.json v1.16 + curadoria de galerias do fundador em 19/09/2026",
  "galerias": {
   "Casal_Homoafetivo": {
    "titulo": "Casal Homoafetivo",
    "proposito": "Diversidade real do acervo",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "homologada_por": "Matheus (fundador) — 19/09/2026",
    "fotos": [
     {
      "id": "DDRIO-HERO-00130",
@@ -68,15 +68,15 @@
      "marca_dagua_antiga": true
     }
    ],
-   "liberada_para_agente": false,
+   "liberada_para_agente": true,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "HOMOLOGADA E LIBERADA pelo fundador em 19/09/2026",
    "usar_frase_como_legenda": false
   },
   "Despedida_Traineira": {
    "titulo": "Despedida / Grupo - Traineira",
    "proposito": "Peca de despedida e grupo em traineira",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "homologada_por": "Matheus (fundador) — 19/09/2026",
    "fotos": [
     {
      "id": "DDRIO-HERO-00021",
@@ -166,15 +166,15 @@
      "frase_origem": "catalogo (promessa_visual)"
     }
    ],
-   "liberada_para_agente": false,
+   "liberada_para_agente": true,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "HOMOLOGADA E LIBERADA pelo fundador em 19/09/2026",
    "usar_frase_como_legenda": false
   },
   "Despedida_Veleiro": {
    "titulo": "Despedida de Solteira - Veleiro",
    "proposito": "Peca de despedida em veleiro",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "homologada_por": "Matheus (fundador) — 19/09/2026",
    "fotos": [
     {
      "id": "DDRIO-HERO-00137",
@@ -213,19 +213,6 @@
       "servico-de-bordo"
      ],
      "frase": "o grupo inteiro, o Pao de Acucar e o Cristo na mesma foto",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00138",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00138.jpg",
-     "nome": "Grupo de amigas na proa da Dona Canoa com o Corcovado ao pôr do sol",
-     "valor": "A",
-     "mostra": [
-      "grupo",
-      "paisagem",
-      "por-do-sol"
-     ],
-     "frase": "a despedida terminando no melhor por do sol do Rio",
      "frase_origem": "catalogo (promessa_visual)"
     },
     {
@@ -331,9 +318,9 @@
      "frase_origem": "catalogo (promessa_visual)"
     }
    ],
-   "liberada_para_agente": false,
+   "liberada_para_agente": true,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "HOMOLOGADA E LIBERADA pelo fundador em 19/09/2026 — 00138 retirada: é traineira, não veleiro",
    "usar_frase_como_legenda": false
   },
   "Embarcacoes": {
@@ -601,6 +588,7 @@
      "valor": "A",
      "mostra": [
       "crianca",
+      "familia",
       "vela"
      ],
      "frase": "as criancas se divertem a bordo",
@@ -1277,31 +1265,9 @@
   },
   "Operacional_Chegada": {
    "titulo": "Operacional - chegada e embarque",
-   "proposito": "Instrucao de chegada e confirmacao de reserva (WhatsApp, OTA, atendimento)",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "proposito": "Chegada e embarque. Lista ECUMÊNICA: só entra ativo cuja vocação principal é o ponto de encontro, o píer, a marina ou o momento anterior à saída. Curadoria do fundador em 19/09/2026.",
+   "homologada_por": "Matheus (fundador) — 19/09/2026",
    "fotos": [
-    {
-     "id": "DDRIO-HERO-00001",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00001.jpg",
-     "nome": "Equipe posando no convés da traineira",
-     "valor": "A",
-     "mostra": [
-      "embarque"
-     ],
-     "frase": "quem cuida de voce a bordo e um time inteiro",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00145",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00145.jpg",
-     "nome": "Equipe DDRio reunida no cais — quem somos",
-     "valor": "A",
-     "mostra": [
-      "embarque"
-     ],
-     "frase": "quem somos: o time que opera o servico",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
     {
      "id": "DDRIO-HERO-00120",
      "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00120.jpg",
@@ -1328,42 +1294,6 @@
      "frase_origem": "catalogo (promessa_visual)"
     },
     {
-     "id": "DDRIO-HERO-00037",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00037.jpg",
-     "nome": "Solário na proa da lancha atracada",
-     "valor": "B",
-     "mostra": [
-      "embarcacao",
-      "embarque"
-     ],
-     "frase": "a area de sol e sua",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00038",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00038.jpg",
-     "nome": "Convés da lancha ancorada na marina do Rio",
-     "valor": "B",
-     "mostra": [
-      "embarcacao",
-      "embarque"
-     ],
-     "frase": "espaco para se esticar ao sol",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00084",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00084.jpg",
-     "nome": "Salão interno da lancha com mesa e sofás",
-     "valor": "B",
-     "mostra": [
-      "embarcacao",
-      "embarque"
-     ],
-     "frase": "tem area interna com sombra e mesa",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
      "id": "DDRIO-HERO-00029",
      "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00029.jpg",
      "nome": "Veleiro atracado na marina ao pôr do sol",
@@ -1374,18 +1304,6 @@
       "por-do-sol"
      ],
      "frase": "e daqui que voce parte",
-     "frase_origem": "catalogo (promessa_visual)"
-    },
-    {
-     "id": "DDRIO-HERO-00085",
-     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00085.jpg",
-     "nome": "Interior da cabine da lancha com cama",
-     "valor": "C",
-     "mostra": [
-      "embarcacao",
-      "embarque"
-     ],
-     "frase": "ha cabine para descansar",
      "frase_origem": "catalogo (promessa_visual)"
     },
     {
@@ -1408,18 +1326,19 @@
       "A4",
       "A9"
      ],
-     "assinatura_terceiro": "assinatura Luciana Nogueira legivel no canto inferior direito"
+     "assinatura_terceiro": "assinatura Luciana Nogueira legivel no canto inferior direito",
+     "assinatura_terceiro_liberada": "Assinatura de fotógrafa legível. Liberada por decisão expressa do fundador em 19/09/2026 — exceção nomeada no CCE-2026-003 §4-quater."
     }
    ],
-   "liberada_para_agente": false,
+   "liberada_para_agente": true,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "HOMOLOGADA E LIBERADA pelo fundador em 19/09/2026 — depurada de 10 para 4 — só o que pertence ao grupo chegada/embarque",
    "usar_frase_como_legenda": false
   },
   "Private_Sunset_Casal": {
    "titulo": "Private Sunset - Casal",
    "proposito": "Pagina do Private Sunset para casal",
-   "homologada_por": "Matheus (fundador) - decisoes D1-D6 de 19/08/2026",
+   "homologada_por": "Matheus (fundador) — 19/09/2026",
    "fotos": [
     {
      "id": "DDRIO-HERO-00069",
@@ -1590,11 +1509,23 @@
       "A9"
      ],
      "marca_dagua_antiga": true
+    },
+    {
+     "id": "DDRIO-HERO-00009",
+     "url": "https://raw.githubusercontent.com/matheusddrio/ddrio-fotos/main/fotos/DDRIO-HERO-00009.jpg",
+     "nome": "Silhueta de casal se beijando ao pôr do sol",
+     "valor": "B",
+     "mostra": [
+      "casal",
+      "por-do-sol"
+     ],
+     "frase": "um fim de tarde a dois",
+     "frase_origem": "catalogo (promessa_visual)"
     }
    ],
-   "liberada_para_agente": false,
+   "liberada_para_agente": true,
    "legenda": "",
-   "estado_curadoria": "PENDENTE DE CURADORIA - nao enviavel",
+   "estado_curadoria": "HOMOLOGADA E LIBERADA pelo fundador em 19/09/2026 — 00009 acrescentada",
    "usar_frase_como_legenda": false
   },
   "Servico_de_Bordo": {
@@ -1915,6 +1846,7 @@
      "foco_principal": "crianca",
      "mostra": [
       "crianca",
+      "familia",
       "vela"
      ],
      "frase": "Criança a bordo é rotina aqui.",
